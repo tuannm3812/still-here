@@ -9,7 +9,7 @@ Donors sponsor the shelter pets a model expects to wait longest for adoption.
 - Payments are simulated. Nothing is charged.
 - The wait model runs in your browser. The page loads only its own files.
 
-This repository holds the built site only (from source commit `226bb65`). The source code
+This repository holds the built site only (from source commit `96cc8bd`). The source code
 and the Kaggle notebook will be published with the entry. Licence: MIT for code, CC BY
 4.0 for text, see [LICENSE](LICENSE). Fonts: Fraunces and Figtree, SIL Open Font
 License (`fonts/`).

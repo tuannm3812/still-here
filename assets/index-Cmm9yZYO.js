@@ -96,7 +96,7 @@
     <p class="sandbox">Sandbox. Nothing is charged: this demo records a simulated pledge in your browser only.</p>
     <div class="checkout-head">${P(n.form,72,!0)}<h1>Sponsor ${D(n.form.Name)}</h1></div>
     <p>${D(n.form.Name)}'s care costs about ${h(r)} a month. ${n.pledgedMonthlyRm>0?`Sponsors cover ${h(n.pledgedMonthlyRm)} of it so far${a>0?`, so ${h(a)} is still open`:`, so the month is covered`}.`:`No one sponsors it yet.`} Your gift goes to ${D(n.shelter.name)} each month until ${D(n.form.Name)} is adopted, then we suggest the next pet.</p>
-    <form id="pay" class="pay">
+    <form id="pay" class="pay" novalidate>
       <fieldset class="amounts"><legend>Monthly amount</legend>
         ${i.map((e,t)=>`<label class="seg"><input type="radio" name="amount" value="${e}" ${t===i.length-1?`checked`:``}/>
               <span>${h(e)} <small>${e>=r?`a full month of care`:`${Math.round(e/r*100)}% of a month`}</small></span></label>`).join(``)}
