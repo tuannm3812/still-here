@@ -1,0 +1,27 @@
+{
+  "about": "Monthly care cost per pet, used to turn expected days in care into a funding need. Owner decision D-016 (17 Dec 2026, \"follow yours\"): food only by default, full care as an opt-in switch, shelters may override per pet. Every figure is a labelled scenario, never a forecast. Food only has a dated source; full care keeps an undated sponsor page with a dated lower reference (owner, 17 Dec 2026).",
+  "currency": "MYR",
+  "days_per_month": 30,
+  "default": "food_only",
+  "shelter_override": true,
+  "scenarios": [
+    {
+      "id": "food_only",
+      "label": "Food only",
+      "monthly_rm": 43,
+      "derivation": "RM 75,000 a month on food for about 1,750 animals = RM 42.86, rounded",
+      "source": "Free Malaysia Today, 'How Penang animal shelter with no-kill policy cares for 1,700 strays', 27 Jul 2026 (SPCA Seberang Perai: about RM 75,000 a month on food for 1,400 dogs and 350 cats)",
+      "retrieved": "2026-12-16",
+      "status": "scenario; dated news report, one shelter, food only"
+    },
+    {
+      "id": "full_care",
+      "label": "Full care",
+      "monthly_rm": 450,
+      "derivation": "full monthly sponsorship of one dog",
+      "source": "WOOFF Langkawi sponsor page (undated; retrieved 16 Dec 2026)",
+      "retrieved": "2026-12-16",
+      "status": "scenario; undated source kept by owner choice (17 Dec 2026); dated lower reference: SPCA Kota Kinabalu dog sponsorship RM 120 a month (Daily Express, 18 Dec 2025)"
+    }
+  ]
+}

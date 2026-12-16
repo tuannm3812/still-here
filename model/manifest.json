@@ -1,0 +1,23 @@
+{
+ "model_version": "time-in-care-2.1",
+ "notebook": "1_time_in_care v2.1",
+ "trained_on": "11221 development profiles, 2019 Adoption Prediction",
+ "holdout": {
+  "fingerprint": "7e747bb0ecd3",
+  "profiles": 3772,
+  "served_log_loss": 1.352700719639172,
+  "served_qwk": 0.3647584202043368,
+  "note": "2.1 adds calibration chosen on development after 2.0 was scored on this hold-out"
+ },
+ "lightgbm_rounds": 93,
+ "versions": {
+  "lightgbm": "4.7.0",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "scikit-learn": "1.10.0"
+ },
+ "files": {
+  "model.json": "629443a78bcd0fd5b7e99024aea36511e3cbff038a08341f49d4c95f95b4663d",
+  "fixtures.json": "694a2346460c608297ab03eee47d2ba630eca4bd2eb9474a382135b344c26858"
+ }
+}
