@@ -1,5 +1,5 @@
 {
- "about": "Synthetic demo pets and shelters, seed 20261217 (synthetic/make_app_data.py). No competition profile, text or photo. Biscuit matches the deck.",
+ "about": "Synthetic demo pets and shelters, seed 20261217 (synthetic/make_app_data.py). No competition profile, text or photo. Biscuit matches the deck. seed_sponsor_rm is the monthly RM pledged by synthetic demo sponsors (seed 20261218), not by real donors.",
  "seed": 20261217,
  "shelters": [
   {
@@ -44,7 +44,8 @@
     "PhotoAmt": 0,
     "Name": "Biscuit",
     "Description": "Biscuit is a calm two year old mixed breed girl who loves walks and naps in the sun. She is vaccinated and dewormed, good with kids and other dogs, and waits for a family."
-   }
+   },
+   "seed_sponsor_rm": 14
   },
   {
    "id": "kopi",
@@ -71,7 +72,8 @@
     "PhotoAmt": 8,
     "Name": "Kopi",
     "Description": "Kopi is a curious cat who loves chasing leaves. Good with other dogs and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 10
   },
   {
    "id": "mochi",
@@ -98,7 +100,8 @@
     "PhotoAmt": 1,
     "Name": "Mochi",
     "Description": "Mochi is a cheeky dog who loves playing fetch. Good with other dogs and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 0
   },
   {
    "id": "milo",
@@ -125,7 +128,8 @@
     "PhotoAmt": 3,
     "Name": "Milo",
     "Description": "Milo is a calm dog who loves belly rubs. Good with older people and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 30
   },
   {
    "id": "roti",
@@ -152,7 +156,8 @@
     "PhotoAmt": 3,
     "Name": "Roti",
     "Description": "Roti is a curious dog who loves naps in the sun. Good with other dogs and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 15
   },
   {
    "id": "sambal",
@@ -179,7 +184,8 @@
     "PhotoAmt": 3,
     "Name": "Sambal",
     "Description": "Sambal is a curious dog who loves playing fetch. Good with older people and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 0
   },
   {
    "id": "pandan",
@@ -206,7 +212,8 @@
     "PhotoAmt": 2,
     "Name": "Pandan",
     "Description": "Pandan is a curious dog who loves chasing leaves. Good with other dogs and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 0
   },
   {
    "id": "lychee",
@@ -233,7 +240,8 @@
     "PhotoAmt": 5,
     "Name": "Lychee",
     "Description": "Lychee is a gentle dog who loves chasing leaves. Good with kids and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 0
   },
   {
    "id": "tofu",
@@ -260,7 +268,8 @@
     "PhotoAmt": 0,
     "Name": "Tofu",
     "Description": "Tofu is a cheeky dog who loves belly rubs. Good with other cats and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 30
   },
   {
    "id": "kaya",
@@ -287,7 +296,8 @@
     "PhotoAmt": 5,
     "Name": "Kaya",
     "Description": "Kaya is a cheeky cat who loves belly rubs. Good with other dogs and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 0
   },
   {
    "id": "ondeh",
@@ -314,7 +324,8 @@
     "PhotoAmt": 0,
     "Name": "Ondeh",
     "Description": "Ondeh is a playful cat who loves chasing leaves. Good with other dogs and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 10
   },
   {
    "id": "nasi",
@@ -341,7 +352,8 @@
     "PhotoAmt": 3,
     "Name": "Nasi",
     "Description": "Nasi is a cheeky dog who loves watching the rain. Good with other cats and waiting for a family."
-   }
+   },
+   "seed_sponsor_rm": 20
   }
  ]
 }
